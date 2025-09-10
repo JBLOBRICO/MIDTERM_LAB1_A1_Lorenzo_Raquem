@@ -32,13 +32,7 @@ namespace elective_2_gradesheet.Data.Entities
         public virtual ICollection<Activity> Activities { get; set; } = [];
     }
 
-    public enum GradingPeriod
-    {
-        Prelim,
-        Midterm,
-        PreFinals,
-        Finals
-    }
+  
 
     public enum Session
     {
